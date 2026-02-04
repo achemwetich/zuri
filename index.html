@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luxury accommodation and professional conference facilities at Vantage Hotel. Elegant stays and productive spaces designed for comfort and focus.">
+    <title>Vantage Hotel | Luxury Stays & Seamless Conferences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 0; }
+            12.5%, 37.5% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+        
+        @keyframes fadeInOut2 {
+            0%, 25% { opacity: 0; }
+            37.5%, 62.5% { opacity: 1; }
+            75%, 100% { opacity: 0; }
+        }
+        
+        @keyframes fadeInOut3 {
+            0%, 50% { opacity: 0; }
+            62.5%, 87.5% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        
+        @keyframes fadeInOut4 {
+            0%, 75% { opacity: 0; }
+            87.5%, 100% { opacity: 1; }
+        }
+        
+        .slider img {
+            animation-duration: 24s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        
+        .slider img:nth-child(1) { animation-name: fadeInOut; }
+        .slider img:nth-child(2) { animation-name: fadeInOut2; }
+        .slider img:nth-child(3) { animation-name: fadeInOut3; }
+        .slider img:nth-child(4) { animation-name: fadeInOut4; }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen antialiased">
+
+    <!-- Hero Section with Image Slider -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="slider absolute inset-0">
+            <img src="https://www.decorilla.com/online-decorating/wp-content/uploads/2023/08/Master-bedroom-inspiration-for-a-luxurious-interior-design.jpg" alt="Luxury hotel suite with elegant dark interiors" class="absolute inset-0 w-full h-full object-cover">
+            <img src="https://www.bocadolobo.com/en/inspiration-and-ideas/wp-content/uploads/2024/12/bedroom-pixel-nightstand-boca-do-lobo-odette-bed-1024x766.jpeg" alt="Modern luxury bedroom with premium furnishings" class="absolute inset-0 w-full h-full object-cover">
+            <img src="https://www.dgicommunications.com/wp-content/uploads/2020/01/MicrosoftTeams-image-3.jpg" alt="Professional conference room with advanced facilities" class="absolute inset-0 w-full h-full object-cover">
+            <img src="https://i.pinimg.com/736x/10/a4/9d/10a49d7eb13df226b7a090c0b041746a.jpg" alt="Luxury hotel exterior at night" class="absolute inset-0 w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gray-950/60"></div>
+
+        <!-- Subtle blurred accents -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-10 left-10 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-teal-600/10 rounded-full blur-3xl"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-violet-500/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+            <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-8">
+                Luxury Stays.<span class="block md:inline"> Seamless Conferences.</span>
+            </h1>
+            <p class="text-lg sm:text-xl md:text-2xl max-w-3xl mx-auto opacity-90 mb-12">
+                Elegant lodging and professional meeting spaces designed for comfort and productivity.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#contact" class="bg-teal-500 text-gray-950 px-10 py-5 rounded-full text-xl font-semibold hover:bg-teal-400 hover:scale-105 transition duration-300">
+                    Explore Our Services
+                </a>
+                <a href="#contact" class="border border-teal-400 text-teal-300 px-10 py-5 rounded-full text-xl font-semibold hover:bg-teal-500/20 transition duration-300">
+                    Plan a Conference
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview with Images -->
+    <section class="py-24 lg:py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-3 transition duration-500">
+                    <img src="https://www.decorilla.com/online-decorating/wp-content/uploads/2023/08/Master-bedroom-inspiration-for-a-luxurious-interior-design.jpg" alt="Serene luxury suite" class="w-full h-72 object-cover">
+                    <div class="p-10 lg:p-12">
+                        <h3 class="text-3xl font-semibold mb-6">Luxury Lodging</h3>
+                        <p class="text-lg leading-relaxed opacity-90">
+                            Serene, spacious suites with premium amenities, thoughtful design, and complete privacy for restorative stays.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-3 transition duration-500">
+                    <img src="https://www.mount-it.com/cdn/shop/articles/featured-image-d0441082-0623-4373-8522-80b5701c026c_c23c88eb-f0c9-4136-85fa-6ace71db91db.jpg?v=1763575784&width=885" alt="Modern conference room" class="w-full h-72 object-cover">
+                    <div class="p-10 lg:p-12">
+                        <h3 class="text-3xl font-semibold mb-6">Conference & Meeting Rooms</h3>
+                        <p class="text-lg leading-relaxed opacity-90">
+                            Modern, fully equipped spaces with seamless technology and ergonomic layouts for productive meetings and events.
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-3 transition duration-500">
+                    <img src="https://www.housecustomize.com/wp-content/uploads/2025/10/high-end-and-minimalist-hotel-lobby-with-simple-design-1024x574.png" alt="Elegant reception and support area" class="w-full h-72 object-cover">
+                    <div class="p-10 lg:p-12">
+                        <h3 class="text-3xl font-semibold mb-6">Business & Event Support</h3>
+                        <p class="text-lg leading-relaxed opacity-90">
+                            Dedicated professional assistance ensuring flawless execution, from planning to on-site coordination.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conference Highlight Section with Full-Width Image -->
+    <section class="py-32 lg:py-48 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://www.dgicommunications.com/wp-content/uploads/2020/01/MicrosoftTeams-image-3.jpg" alt="Executive conference facilities" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-gray-950/50 to-gray-950/80"></div>
+        </div>
+        <div class="relative z-10 max-w-5xl mx-auto text-center px-6">
+            <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-10">
+                Built for meetings, events, and executive gatherings.
+            </h2>
+            <p class="text-xl md:text-2xl opacity-90 max-w-3xl mx-auto">
+                Spaces designed to support productivity without distraction.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience Promise -->
+    <section class="py-24 lg:py-32">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-16 text-center">
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-medium mb-4">Quiet Rooms</h3>
+                    <p class="text-lg opacity-80">Undisturbed tranquility for rest and focus.</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-medium mb-4">Reliable Facilities</h3>
+                    <p class="text-lg opacity-80">Technology and spaces you can always depend on.</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-medium mb-4">Professional Service</h3>
+                    <p class="text-lg opacity-80">Attentive, discreet support at every step.</p>
+                </div>
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-medium mb-4">Consistent Quality</h3>
+                    <p class="text-lg opacity-80">Excellence delivered in every detail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="contact" class="py-32 lg:py-40">
+        <div class="text-center px-6 max-w-4xl mx-auto">
+            <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-10">
+                Plan Your Stay or Event With Confidence
+            </h2>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="mailto:info@vantagehotel.com" class="bg-teal-500 text-gray-950 px-10 py-5 rounded-full text-xl font-semibold hover:bg-teal-400 hover:scale-105 transition duration-300">
+                    Contact Us
+                </a>
+                <a href="mailto:info@vantagehotel.com?subject=Quotation%20Request" class="border border-teal-400 text-teal-300 px-10 py-5 rounded-full text-xl font-semibold hover:bg-teal-500/20 transition duration-300">
+                    Request a Quotation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-white/10 bg-gray-900/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-center md:text-left">
+                    <h4 class="text-2xl font-bold mb-2">Vantage Hotel</h4>
+                    <p class="opacity-70">Designed for modern hospitality.</p>
+                </div>
+                <div class="text-center md:text-right space-y-2">
+                    <p><a href="mailto:info@vantagehotel.com" class="hover:text-teal-400 transition">info@vantagehotel.com</a></p>
+                    <p><a href="tel:+254700000000" class="hover:text-teal-400 transition">+254 700 000 000</a></p>
+                    <p class="opacity-70">Nairobi, Kenya</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center text-sm opacity-50">
+                &copy; 2026 Vantage Hotel. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
